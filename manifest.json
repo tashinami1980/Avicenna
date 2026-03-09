@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Mindful Search",
+  "version": "1.0",
+  "permissions": ["storage", "tabs"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
